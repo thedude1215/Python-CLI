@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "John",
+    "average_score": 85.0,
+    "age": 20
+  },
+  {
+    "id": 2,
+    "name": "Alice",
+    "average_score": 92.0,
+    "age": 22
+  },
+  {
+    "id": 12,
+    "name": "arna",
+    "average_score": 299.0,
+    "age": 22
+  },
+  {
+    "id": 13,
+    "name": "Ram hari",
+    "average_score": 92.0,
+    "age": 16
+  }
+]
